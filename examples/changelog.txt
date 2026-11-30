@@ -1,0 +1,10 @@
+Version 1.2.0
+- Added a search box to the project list.
+- Fixed a crash when opening an empty report.
+
+Version 1.1.1
+- Fixed exported reports losing their column headings.
+
+Version 1.1.0
+- Added CSV export for reports.
+- Updated the report preview to show the selected date range.
